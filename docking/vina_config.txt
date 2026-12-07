@@ -1,0 +1,14 @@
+receptor = receptor.pdbqt
+ligand = BEN.pdbqt
+
+center_x = -1.759
+center_y = 14.461
+center_z = 16.916
+
+size_x = 24
+size_y = 24
+size_z = 24
+
+exhaustiveness = 8
+seed = 2027
+out = BEN_docked.pdbqt

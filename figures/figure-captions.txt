@@ -1,0 +1,5 @@
+Fig. 1 Benzamidine (teal) occupies the S1 pocket of bovine trypsin, with residues within 4.0 Å of the crystal ligand highlighted in blue-gray.
+
+Fig. 2 The top-ranked Vina pose (orange) overlaps the crystal pose (teal) with a symmetry-aware heavy-atom RMSD of 0.372 Å.
+
+Fig. 3 Crystal benzamidine forms four direct hydrogen bonds with Asp189, Ser190 and Gly219, including two contacts to the Asp189 carboxylate.
